@@ -12,7 +12,7 @@ int main()
 
     char buffer[21];  // dont forget to increase if changing format
 
-    strftime(buffer, sizeof(buffer), "%x %X %p", t);
+    strftime(buffer, sizeof(buffer), "%x %I:%M:%S %p", t);
     printf("%s\n", buffer);
     fflush(stdout);
 
