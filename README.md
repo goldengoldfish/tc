@@ -9,5 +9,5 @@ The objective of this project was initially to save a trivial amount of memory f
 ```sh
 git clone https://github.com/goldengoldfish/tc
 cd tc
-sudo make install
+make install
 ```
