@@ -1,4 +1,4 @@
-// tc.c
+// ticl.c
 
 #include <stdio.h>
 #include <time.h>
