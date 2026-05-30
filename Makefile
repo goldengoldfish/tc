@@ -1,15 +1,6 @@
 CC = gcc
 CFLAGS = -Os
 
-# SRC = tc.c
-# OBJ = $(SRC:.c=.o)
-
-# ifdef XDG_BIN_HOME
-# 	INSTALLPATH = $$XDG_BIN_HOME
-# else
-# 	INSTALLPATH = ~/.local/bin
-# endif
-
 INSTALLPATH = ~/.local/bin
 
 all: tc
