@@ -7,7 +7,7 @@ The objective of this project was initially to save a trivial amount of memory f
 
 ## Installation
 ```sh
-git clone https://github.com/goldengoldfish/tc
-cd tc
+git clone https://github.com/goldengoldfish/ticl
+cd ticl
 make install
 ```
