@@ -1,23 +1,23 @@
-VERSION = 1.0.0
+VERSION = 0.0.1
 
 CC = gcc
 CFLAGS = -Os
 
 INSTALLPATH = ~/.local/bin
 
-all: tc
+all: ticl
 
-tc: tc.c
+ticl: ticl.c
 	$(CC) $(CFLAGS) $^ -o $@
 
 clean:
-	rm -f tc
+	rm -f ticl
 
-install: tc
+install: ticl
 	mkdir -p $(INSTALLPATH)
-	cp -f tc $(INSTALLPATH)/
+	cp -f ticl $(INSTALLPATH)/
 
 uninstall:
-	rm -f $(INSTALLPATH)/tc
+	rm -f $(INSTALLPATH)/ticl
 
 .PHONY: clean install uninstall
