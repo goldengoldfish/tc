@@ -14,6 +14,7 @@ int main()
 
     strftime(buffer, sizeof(buffer), "%x %X %p", t);
     printf("%s\n", buffer);
+    fflush(stdout);
 
     sleep(1);
   }
